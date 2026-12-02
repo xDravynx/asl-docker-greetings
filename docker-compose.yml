@@ -1,0 +1,32 @@
+services:
+  rust:
+    build: ./rust
+    container_name: asl-rust-greeting
+    ports:
+      - "8081:8081"
+    environment:
+      - TZ=${TZ:-America/Chicago}
+
+  java:
+    build: ./java
+    container_name: asl-java-greeting
+    ports:
+      - "8082:8082"
+    environment:
+      - TZ=${TZ:-America/Chicago}
+
+  ruby:
+    build: ./ruby
+    container_name: asl-ruby-greeting
+    ports:
+      - "8083:8083"
+    environment:
+      - TZ=${TZ:-America/Chicago}
+
+  python:
+    build: ./python
+    container_name: asl-python-greeting
+    ports:
+      - "8084:8084"
+    environment:
+      - TZ=${TZ:-America/Chicago}
